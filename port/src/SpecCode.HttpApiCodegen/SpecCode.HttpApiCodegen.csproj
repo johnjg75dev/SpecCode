@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <AssemblyName>SpecCode.HttpApiCodegen</AssemblyName>
+    <RootNamespace>SpecCode.HttpApiCodegen</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../SpecCode.Protocol/SpecCode.Protocol.csproj" />
+  </ItemGroup>
+</Project>

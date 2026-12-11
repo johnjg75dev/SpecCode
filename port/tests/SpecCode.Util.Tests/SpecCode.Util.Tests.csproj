@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>SpecCode.Util.Tests</AssemblyName>
+    <RootNamespace>SpecCode.Util.Tests</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/SpecCode.Util/SpecCode.Util.csproj" />
+    <ProjectReference Include="../../src/SpecCode.Schema/SpecCode.Schema.csproj" />
+    <None Include="Fixtures/machine-paths.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

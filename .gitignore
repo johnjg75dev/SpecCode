@@ -28,6 +28,9 @@ target
 .cache
 .direnv/
 
+# Temporary original-source reference snapshot for the .NET port
+/.reference-temp/
+
 # Local dev files
 opencode-dev
 RELEASE_REVIEW.md

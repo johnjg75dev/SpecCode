@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <AssemblyName>SpecCode.Protocol</AssemblyName>
+    <RootNamespace>SpecCode.Protocol</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../SpecCode.Core/SpecCode.Core.csproj" />
+  </ItemGroup>
+</Project>
