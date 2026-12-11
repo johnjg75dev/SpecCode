@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <AssemblyName>SpecCode.Simulation</AssemblyName>
+    <RootNamespace>SpecCode.Simulation</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../SpecCode.Core/SpecCode.Core.csproj" />
+    <ProjectReference Include="../SpecCode.Protocol/SpecCode.Protocol.csproj" />
+  </ItemGroup>
+</Project>

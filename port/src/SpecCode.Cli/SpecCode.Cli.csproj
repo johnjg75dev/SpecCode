@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>speccode</AssemblyName>
+    <RootNamespace>SpecCode.Cli</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../SpecCode.Core/SpecCode.Core.csproj" />
+    <ProjectReference Include="../SpecCode.Server/SpecCode.Server.csproj" />
+    <ProjectReference Include="../SpecCode.Terminal/SpecCode.Terminal.csproj" />
+  </ItemGroup>
+</Project>

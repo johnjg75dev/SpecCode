@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <AssemblyName>SpecCode.PluginBrowser</AssemblyName>
+    <RootNamespace>SpecCode.PluginBrowser</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../SpecCode.Plugin/SpecCode.Plugin.csproj" />
+  </ItemGroup>
+</Project>

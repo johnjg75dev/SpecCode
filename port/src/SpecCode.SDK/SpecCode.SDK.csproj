@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <AssemblyName>SpecCode.SDK</AssemblyName>
+    <RootNamespace>SpecCode.SDK</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../SpecCode.Client/SpecCode.Client.csproj" />
+  </ItemGroup>
+</Project>

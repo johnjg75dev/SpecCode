@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <AssemblyName>SpecCode.Schema</AssemblyName>
+    <RootNamespace>SpecCode.Schema</RootNamespace>
+  </PropertyGroup>
+</Project>

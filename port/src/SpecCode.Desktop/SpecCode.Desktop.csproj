@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <AssemblyName>SpecCode.Desktop</AssemblyName>
+    <RootNamespace>SpecCode.Desktop</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../SpecCode.Core/SpecCode.Core.csproj" />
+    <ProjectReference Include="../SpecCode.Client/SpecCode.Client.csproj" />
+    <ProjectReference Include="../SpecCode.Server/SpecCode.Server.csproj" />
+  </ItemGroup>
+</Project>
